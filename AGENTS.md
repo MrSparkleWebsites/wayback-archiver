@@ -1,5 +1,10 @@
 # AGENTS.md
 
+## Global operating boundaries (29 November 2026)
+- Never send agent emails, including replies and forwards; prepare/edit unsent drafts only. Existing authorised application transactional email is unaffected. Cloudflare read-only inspection is authorised; every modification requires specific owner approval. No delegation bypass.
+- Default to ordinary Chat and lowest suitable model/effort; use Work or Codex only for demonstrated capability gaps. Bounded handovers must include recipient, model, objective, evidence, completed work, permissions, scope, acceptance criteria and stop conditions. Return verified results and blockers to Chat. Desktop means physical computer.
+- Load current global customization, project context, repository instructions and active work queue before dependent work. Report inaccessible mandatory sources. Preserve stricter project and safety restrictions. Recommend a preferred option with evidence, alternatives, risks and costs before asking the owner to decide. Continue authorised work until completion, material risk, blocker or approval boundary.
+
 ## Project role
 This repository is a small archival utility for preserving public Perth Priority Removals website pages in the Internet Archive. Keep it simple, low-maintenance, and narrowly scoped to archiving.
 
